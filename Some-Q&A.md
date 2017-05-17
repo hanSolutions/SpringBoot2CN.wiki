@@ -9,6 +9,6 @@
    答：我们每周要开一次电话例会，只要你有电话，或者能上网就可以。时间和任务量均根据你的时间把握，但需要尽可能参加每周的例会（大概会在周中的晚上8点左右).
 
 4.工作方式如何？
-   答：我们的翻译文档通过github组织协调（相信大家都会用git）。使用Markdown书写（如果不会markdown可可以简单google一下，作为程序员，应该10分钟就能学会了）。详情请见 Getting Started Page.
+   答：我们的翻译文档通过github组织协调（相信大家都会用git）。使用Markdown书写（如果不会markdown可可以简单google一下，作为程序员，应该10分钟就能学会了）。详情请见 [Getting Started Page](https://github.com/hanSolutions/SpringBoot2CN/wiki/Getting-Started).
 
 
