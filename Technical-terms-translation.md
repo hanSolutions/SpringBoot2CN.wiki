@@ -4,6 +4,8 @@
 | classpath     | 类路径      |
 | dependency | 依赖     |
 | build tools | 构建工具     |
-
+| instruction | 说明 |
+| reference | 参考 |
+| guide | 指南 |
 
 ** TBC
