@@ -5,5 +5,6 @@
 | Gradle |
 | CLI |
 | SDK |
+| shell |
 
 ** TBC
