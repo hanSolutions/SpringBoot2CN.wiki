@@ -4,5 +4,6 @@
 | Maven   |
 | Gradle |
 | CLI |
+| SDK |
 
 ** TBC
