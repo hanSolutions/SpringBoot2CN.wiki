@@ -7,5 +7,6 @@
 | instruction | 说明 |
 | reference | 参考 |
 | guide | 指南 |
+| self-contained HTTP server |  |
 
 ** TBC
