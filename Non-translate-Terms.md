@@ -10,5 +10,6 @@
 | Jetty|
 | Undertow|
 | spring-boot-starter-web|
+| MVC|
 
 ** TBC
