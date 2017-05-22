@@ -11,5 +11,6 @@
 | Undertow|
 | spring-boot-starter-web|
 | MVC|
+| Http|
 
 ** TBC
