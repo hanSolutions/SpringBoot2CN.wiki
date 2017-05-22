@@ -3,7 +3,7 @@ Spring Boot 2.0 中文版
 * Spring Boot英文文档链接: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 * Spring Boot中文翻译链接: http://springboot2.hansolutions.ca/
 
-|章节| 译者  |开始|完成|一审|开始|完成|
+|章节| 译者  |  开始  |  完成  |  一审 |  开始  |  完成  |
 |---|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |08| Haolin |05-15|05-15| Charlie|05-16|05-16|
 |09| Haolin |05-15|05-15| Nate   |05-17|     |
