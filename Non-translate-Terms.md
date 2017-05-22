@@ -9,6 +9,6 @@
 | Tomcat|
 | Jetty|
 | Undertow|
-| spring-boot-starter-web| Spring自定义的启动器的一种|
+| spring-boot-starter-web|
 
 ** TBC
