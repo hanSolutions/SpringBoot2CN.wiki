@@ -15,5 +15,6 @@
 | package|
 |main|
 |JSON|
+|WebJars|
 
 ** TBC
