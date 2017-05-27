@@ -19,5 +19,6 @@
 |GenericConverter|
 |WebJars|
 |Formatter|
+|HTTPMessageConverter|
 
 ** TBC
