@@ -8,5 +8,6 @@
 | reference | 参考 |
 | guide | 指南 |
 | self-contained HTTP server | 自包含网络服务器 |
+| application context | 应用程序上下文 |
 
 ** TBC
