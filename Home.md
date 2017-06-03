@@ -2,6 +2,8 @@ Spring Boot 2.0 中文版
 
 * Spring Boot英文文档链接: http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
 * Spring Boot中文翻译链接: http://springboot2.hansolutions.ca/
+* 不翻译词汇: https://github.com/hanSolutions/SpringBoot2CN/wiki/Non-translate-Terms
+* 专有名词: 
 
 |章节| 译者  |  开始  |  完成  |  一审 |  开始  |  完成  |
 |---|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
