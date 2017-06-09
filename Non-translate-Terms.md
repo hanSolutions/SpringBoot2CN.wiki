@@ -20,5 +20,7 @@
 |WebJars|
 |Formatter|
 |HTTPMessageConverter|
+|deploy|
+|rebuild|
 
 ** TBC
